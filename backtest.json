@@ -1,10 +1,10 @@
 {
   "Premier League": {
-    "n_predictions": 778,
-    "brier_score": 0.617,
-    "log_loss": 1.0354,
-    "naive_baseline_brier": 0.6537,
-    "naive_baseline_log_loss": 1.0794,
+    "n_predictions": 789,
+    "brier_score": 0.6165,
+    "log_loss": 1.0347,
+    "naive_baseline_brier": 0.6533,
+    "naive_baseline_log_loss": 1.0787,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
@@ -22,117 +22,117 @@
       {
         "bucket": "20-30%",
         "predicted_avg": 25.5,
-        "actual_freq": 27.5,
-        "n": 131
+        "actual_freq": 28.7,
+        "n": 136
       },
       {
         "bucket": "30-40%",
-        "predicted_avg": 35.5,
-        "actual_freq": 41.5,
+        "predicted_avg": 35.6,
+        "actual_freq": 40.9,
         "n": 164
       },
       {
         "bucket": "40-50%",
         "predicted_avg": 44.6,
-        "actual_freq": 46.1,
-        "n": 154
+        "actual_freq": 45.9,
+        "n": 157
       },
       {
         "bucket": "50-60%",
         "predicted_avg": 54.4,
-        "actual_freq": 54.5,
-        "n": 110
+        "actual_freq": 55.0,
+        "n": 111
       },
       {
         "bucket": "60-70%",
         "predicted_avg": 64.6,
-        "actual_freq": 58.3,
-        "n": 72
+        "actual_freq": 59.5,
+        "n": 74
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 75.3,
+        "predicted_avg": 75.4,
         "actual_freq": 57.1,
         "n": 28
       },
       {
         "bucket": "80-90%",
-        "predicted_avg": 83.1,
+        "predicted_avg": 83.5,
         "actual_freq": 81.8,
         "n": 11
       }
     ]
   },
   "Championship": {
-    "n_predictions": 1187,
-    "brier_score": 0.6506,
-    "log_loss": 1.0772,
-    "naive_baseline_brier": 0.6512,
-    "naive_baseline_log_loss": 1.0762,
+    "n_predictions": 1210,
+    "brier_score": 0.6508,
+    "log_loss": 1.0776,
+    "naive_baseline_brier": 0.6509,
+    "naive_baseline_log_loss": 1.0758,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
         "bucket": "0-10%",
-        "predicted_avg": 7.4,
-        "actual_freq": 13.3,
-        "n": 15
+        "predicted_avg": 7.3,
+        "actual_freq": 14.3,
+        "n": 14
       },
       {
         "bucket": "10-20%",
-        "predicted_avg": 15.7,
-        "actual_freq": 28.8,
-        "n": 52
+        "predicted_avg": 15.6,
+        "actual_freq": 29.6,
+        "n": 54
       },
       {
         "bucket": "20-30%",
-        "predicted_avg": 26.0,
-        "actual_freq": 34.1,
-        "n": 129
+        "predicted_avg": 25.9,
+        "actual_freq": 32.4,
+        "n": 139
       },
       {
         "bucket": "30-40%",
-        "predicted_avg": 35.6,
-        "actual_freq": 39.9,
+        "predicted_avg": 35.5,
+        "actual_freq": 38.5,
         "n": 286
       },
       {
         "bucket": "40-50%",
-        "predicted_avg": 44.9,
-        "actual_freq": 44.5,
-        "n": 326
+        "predicted_avg": 44.8,
+        "actual_freq": 46.3,
+        "n": 335
       },
       {
         "bucket": "50-60%",
-        "predicted_avg": 54.7,
-        "actual_freq": 41.8,
-        "n": 196
+        "predicted_avg": 54.6,
+        "actual_freq": 42.4,
+        "n": 198
       },
       {
         "bucket": "60-70%",
         "predicted_avg": 64.2,
-        "actual_freq": 60.7,
-        "n": 112
+        "actual_freq": 60.2,
+        "n": 113
       },
       {
         "bucket": "70-80%",
         "predicted_avg": 73.9,
-        "actual_freq": 60.8,
-        "n": 51
+        "actual_freq": 63.5,
+        "n": 52
       },
       {
         "bucket": "80-90%",
-        "predicted_avg": 85.3,
-        "actual_freq": 68.8,
-        "n": 16
+        "predicted_avg": 84.9,
+        "actual_freq": 66.7,
+        "n": 15
       }
     ]
   },
   "League One": {
-    "n_predictions": 1183,
-    "brier_score": 0.6368,
-    "log_loss": 1.0627,
-    "naive_baseline_brier": 0.6474,
-    "naive_baseline_log_loss": 1.0705,
+    "n_predictions": 1186,
+    "brier_score": 0.6372,
+    "log_loss": 1.0633,
+    "naive_baseline_brier": 0.6476,
+    "naive_baseline_log_loss": 1.0708,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
@@ -144,26 +144,26 @@
       {
         "bucket": "10-20%",
         "predicted_avg": 15.3,
-        "actual_freq": 32.7,
+        "actual_freq": 30.9,
         "n": 55
       },
       {
         "bucket": "20-30%",
         "predicted_avg": 25.6,
-        "actual_freq": 30.2,
+        "actual_freq": 30.8,
         "n": 172
       },
       {
         "bucket": "30-40%",
-        "predicted_avg": 35.4,
-        "actual_freq": 36.3,
+        "predicted_avg": 35.5,
+        "actual_freq": 35.9,
         "n": 273
       },
       {
         "bucket": "40-50%",
-        "predicted_avg": 44.9,
-        "actual_freq": 46.2,
-        "n": 290
+        "predicted_avg": 45.0,
+        "actual_freq": 46.4,
+        "n": 291
       },
       {
         "bucket": "50-60%",
@@ -174,12 +174,12 @@
       {
         "bucket": "60-70%",
         "predicted_avg": 64.2,
-        "actual_freq": 69.3,
-        "n": 114
+        "actual_freq": 69.0,
+        "n": 116
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 74.0,
+        "predicted_avg": 73.9,
         "actual_freq": 57.5,
         "n": 40
       },
@@ -192,136 +192,136 @@
     ]
   },
   "Ligue 1": {
-    "n_predictions": 623,
-    "brier_score": 0.5991,
-    "log_loss": 1.0171,
+    "n_predictions": 632,
+    "brier_score": 0.5994,
+    "log_loss": 1.0166,
     "naive_baseline_brier": 0.6373,
-    "naive_baseline_log_loss": 1.0551,
+    "naive_baseline_log_loss": 1.0547,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
         "bucket": "0-10%",
-        "predicted_avg": 6.7,
-        "actual_freq": 18.2,
-        "n": 22
+        "predicted_avg": 6.6,
+        "actual_freq": 23.8,
+        "n": 21
       },
       {
         "bucket": "10-20%",
-        "predicted_avg": 15.5,
-        "actual_freq": 30.2,
-        "n": 53
+        "predicted_avg": 15.4,
+        "actual_freq": 29.1,
+        "n": 55
       },
       {
         "bucket": "20-30%",
-        "predicted_avg": 25.5,
-        "actual_freq": 24.0,
-        "n": 96
+        "predicted_avg": 25.6,
+        "actual_freq": 23.2,
+        "n": 99
       },
       {
         "bucket": "30-40%",
         "predicted_avg": 35.2,
-        "actual_freq": 41.0,
-        "n": 100
+        "actual_freq": 39.2,
+        "n": 102
       },
       {
         "bucket": "40-50%",
-        "predicted_avg": 44.9,
-        "actual_freq": 53.6,
-        "n": 112
+        "predicted_avg": 45.1,
+        "actual_freq": 53.8,
+        "n": 117
       },
       {
         "bucket": "50-60%",
-        "predicted_avg": 54.7,
-        "actual_freq": 54.4,
-        "n": 90
+        "predicted_avg": 54.8,
+        "actual_freq": 56.3,
+        "n": 87
       },
       {
         "bucket": "60-70%",
-        "predicted_avg": 64.9,
-        "actual_freq": 53.2,
-        "n": 77
+        "predicted_avg": 64.8,
+        "actual_freq": 51.3,
+        "n": 76
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 73.9,
+        "predicted_avg": 73.8,
         "actual_freq": 69.8,
         "n": 43
       },
       {
         "bucket": "80-90%",
-        "predicted_avg": 84.4,
-        "actual_freq": 83.3,
-        "n": 24
+        "predicted_avg": 84.2,
+        "actual_freq": 84.6,
+        "n": 26
       },
       {
         "bucket": "90-100%",
-        "predicted_avg": 92.4,
+        "predicted_avg": 92.3,
         "actual_freq": 83.3,
         "n": 6
       }
     ]
   },
   "Bundesliga": {
-    "n_predictions": 610,
-    "brier_score": 0.6156,
-    "log_loss": 1.0347,
-    "naive_baseline_brier": 0.653,
-    "naive_baseline_log_loss": 1.0779,
+    "n_predictions": 618,
+    "brier_score": 0.6101,
+    "log_loss": 1.0258,
+    "naive_baseline_brier": 0.6517,
+    "naive_baseline_log_loss": 1.0759,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
         "bucket": "0-10%",
         "predicted_avg": 5.6,
-        "actual_freq": 16.7,
-        "n": 30
+        "actual_freq": 14.3,
+        "n": 28
       },
       {
         "bucket": "10-20%",
         "predicted_avg": 15.5,
-        "actual_freq": 23.2,
-        "n": 56
+        "actual_freq": 22.4,
+        "n": 58
       },
       {
         "bucket": "20-30%",
         "predicted_avg": 25.3,
-        "actual_freq": 23.9,
-        "n": 109
+        "actual_freq": 24.3,
+        "n": 111
       },
       {
         "bucket": "30-40%",
-        "predicted_avg": 34.9,
-        "actual_freq": 34.8,
-        "n": 112
+        "predicted_avg": 35.0,
+        "actual_freq": 33.0,
+        "n": 109
       },
       {
         "bucket": "40-50%",
-        "predicted_avg": 44.8,
-        "actual_freq": 50.0,
-        "n": 96
+        "predicted_avg": 44.7,
+        "actual_freq": 51.5,
+        "n": 99
       },
       {
         "bucket": "50-60%",
         "predicted_avg": 54.6,
-        "actual_freq": 50.6,
-        "n": 87
+        "actual_freq": 52.3,
+        "n": 88
       },
       {
         "bucket": "60-70%",
-        "predicted_avg": 64.6,
-        "actual_freq": 60.0,
-        "n": 65
+        "predicted_avg": 64.7,
+        "actual_freq": 62.0,
+        "n": 71
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 74.6,
-        "actual_freq": 68.8,
-        "n": 32
+        "predicted_avg": 74.4,
+        "actual_freq": 66.7,
+        "n": 30
       },
       {
         "bucket": "80-90%",
-        "predicted_avg": 85.4,
-        "actual_freq": 87.5,
-        "n": 16
+        "predicted_avg": 85.1,
+        "actual_freq": 88.2,
+        "n": 17
       },
       {
         "bucket": "90-100%",
@@ -332,11 +332,11 @@
     ]
   },
   "Serie A": {
-    "n_predictions": 792,
-    "brier_score": 0.5831,
-    "log_loss": 0.987,
-    "naive_baseline_brier": 0.6545,
-    "naive_baseline_log_loss": 1.0801,
+    "n_predictions": 804,
+    "brier_score": 0.5844,
+    "log_loss": 0.9888,
+    "naive_baseline_brier": 0.6547,
+    "naive_baseline_log_loss": 1.0803,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
@@ -348,14 +348,14 @@
       {
         "bucket": "10-20%",
         "predicted_avg": 15.6,
-        "actual_freq": 18.1,
-        "n": 138
+        "actual_freq": 18.6,
+        "n": 140
       },
       {
         "bucket": "20-30%",
         "predicted_avg": 25.2,
-        "actual_freq": 28.8,
-        "n": 125
+        "actual_freq": 28.7,
+        "n": 129
       },
       {
         "bucket": "30-40%",
@@ -365,27 +365,27 @@
       },
       {
         "bucket": "40-50%",
-        "predicted_avg": 45.1,
-        "actual_freq": 52.6,
-        "n": 116
+        "predicted_avg": 45.0,
+        "actual_freq": 51.2,
+        "n": 121
       },
       {
         "bucket": "50-60%",
-        "predicted_avg": 54.9,
-        "actual_freq": 53.2,
-        "n": 111
+        "predicted_avg": 55.0,
+        "actual_freq": 53.6,
+        "n": 110
       },
       {
         "bucket": "60-70%",
-        "predicted_avg": 64.2,
-        "actual_freq": 67.1,
-        "n": 73
+        "predicted_avg": 64.1,
+        "actual_freq": 66.2,
+        "n": 74
       },
       {
         "bucket": "70-80%",
         "predicted_avg": 74.1,
-        "actual_freq": 72.7,
-        "n": 44
+        "actual_freq": 73.3,
+        "n": 45
       },
       {
         "bucket": "80-90%",
@@ -396,48 +396,48 @@
     ]
   },
   "La Liga": {
-    "n_predictions": 799,
-    "brier_score": 0.5927,
-    "log_loss": 0.9983,
-    "naive_baseline_brier": 0.64,
-    "naive_baseline_log_loss": 1.0602,
+    "n_predictions": 810,
+    "brier_score": 0.5924,
+    "log_loss": 0.998,
+    "naive_baseline_brier": 0.6411,
+    "naive_baseline_log_loss": 1.0617,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
         "bucket": "0-10%",
-        "predicted_avg": 5.8,
-        "actual_freq": 20.0,
-        "n": 15
+        "predicted_avg": 5.7,
+        "actual_freq": 21.4,
+        "n": 14
       },
       {
         "bucket": "10-20%",
         "predicted_avg": 16.0,
-        "actual_freq": 21.6,
-        "n": 74
+        "actual_freq": 21.8,
+        "n": 78
       },
       {
         "bucket": "20-30%",
-        "predicted_avg": 24.7,
-        "actual_freq": 35.2,
-        "n": 91
+        "predicted_avg": 24.8,
+        "actual_freq": 34.8,
+        "n": 89
       },
       {
         "bucket": "30-40%",
         "predicted_avg": 35.4,
-        "actual_freq": 39.0,
-        "n": 164
+        "actual_freq": 38.1,
+        "n": 168
       },
       {
         "bucket": "40-50%",
         "predicted_avg": 44.6,
-        "actual_freq": 41.9,
-        "n": 172
+        "actual_freq": 41.7,
+        "n": 175
       },
       {
         "bucket": "50-60%",
-        "predicted_avg": 54.7,
-        "actual_freq": 45.9,
-        "n": 109
+        "predicted_avg": 54.6,
+        "actual_freq": 46.4,
+        "n": 112
       },
       {
         "bucket": "60-70%",
@@ -447,7 +447,7 @@
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 75.0,
+        "predicted_avg": 74.9,
         "actual_freq": 74.6,
         "n": 59
       },
@@ -459,72 +459,72 @@
       },
       {
         "bucket": "90-100%",
-        "predicted_avg": 93.2,
+        "predicted_avg": 93.1,
         "actual_freq": 75.0,
         "n": 8
       }
     ]
   },
   "Eredivisie": {
-    "n_predictions": 641,
-    "brier_score": 0.6034,
-    "log_loss": 1.0155,
-    "naive_baseline_brier": 0.6498,
-    "naive_baseline_log_loss": 1.0742,
+    "n_predictions": 650,
+    "brier_score": 0.6041,
+    "log_loss": 1.0164,
+    "naive_baseline_brier": 0.6503,
+    "naive_baseline_log_loss": 1.0748,
     "beats_naive_baseline": true,
     "home_win_calibration": [
       {
         "bucket": "0-10%",
-        "predicted_avg": 5.4,
+        "predicted_avg": 5.3,
         "actual_freq": 31.6,
         "n": 19
       },
       {
         "bucket": "10-20%",
-        "predicted_avg": 15.8,
-        "actual_freq": 19.5,
-        "n": 41
+        "predicted_avg": 15.9,
+        "actual_freq": 18.6,
+        "n": 43
       },
       {
         "bucket": "20-30%",
-        "predicted_avg": 24.8,
-        "actual_freq": 24.0,
-        "n": 96
+        "predicted_avg": 24.9,
+        "actual_freq": 24.5,
+        "n": 98
       },
       {
         "bucket": "30-40%",
-        "predicted_avg": 35.5,
-        "actual_freq": 40.0,
-        "n": 110
+        "predicted_avg": 35.4,
+        "actual_freq": 40.2,
+        "n": 112
       },
       {
         "bucket": "40-50%",
         "predicted_avg": 44.8,
-        "actual_freq": 40.4,
-        "n": 104
+        "actual_freq": 41.7,
+        "n": 108
       },
       {
         "bucket": "50-60%",
-        "predicted_avg": 54.8,
-        "actual_freq": 41.9,
-        "n": 93
+        "predicted_avg": 55.0,
+        "actual_freq": 40.0,
+        "n": 95
       },
       {
         "bucket": "60-70%",
-        "predicted_avg": 64.1,
-        "actual_freq": 53.8,
-        "n": 78
+        "predicted_avg": 64.3,
+        "actual_freq": 54.7,
+        "n": 75
       },
       {
         "bucket": "70-80%",
-        "predicted_avg": 74.1,
-        "actual_freq": 71.7,
+        "predicted_avg": 73.9,
+        "actual_freq": 73.9,
         "n": 46
       },
       {
         "bucket": "80-90%",
         "predicted_avg": 84.6,
-        "actual_freq": 78.0,
+        "actual_freq": 75.6,
         "n": 41
       },
       {
